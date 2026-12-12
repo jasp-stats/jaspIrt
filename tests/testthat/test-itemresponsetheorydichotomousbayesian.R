@@ -80,8 +80,6 @@ options$priorThresholdNormalMean <- 0
 options$priorThresholdNormalSd <- 1
 options$priorThresholdStudentDf <- 1
 options$priorThresholdStudentLocation <- 1
-options$priorThresholdUniformMax <- 0
-options$priorThresholdUniformMin <- 1
 options$priorZeta <- "priorZetaNormal"
 options$priorZetaCauchyLocation <- 0
 options$priorZetaCauchyScale <- 1
@@ -199,8 +197,6 @@ options$priorThresholdNormalMean <- 0
 options$priorThresholdNormalSd <- 1
 options$priorThresholdStudentDf <- 1
 options$priorThresholdStudentLocation <- 1
-options$priorThresholdUniformMax <- 0
-options$priorThresholdUniformMin <- 1
 options$priorZeta <- "priorZetaNormal"
 options$priorZetaCauchyLocation <- 0
 options$priorZetaCauchyScale <- 1
@@ -317,8 +313,6 @@ options$priorThresholdNormalMean <- 0
 options$priorThresholdNormalSd <- 1
 options$priorThresholdStudentDf <- 1
 options$priorThresholdStudentLocation <- 1
-options$priorThresholdUniformMax <- 0
-options$priorThresholdUniformMin <- 1
 options$priorZeta <- "priorZetaNormal"
 options$priorZetaCauchyLocation <- 0
 options$priorZetaCauchyScale <- 1
@@ -436,8 +430,6 @@ options$priorThresholdNormalMean <- 0
 options$priorThresholdNormalSd <- 1
 options$priorThresholdStudentDf <- 1
 options$priorThresholdStudentLocation <- 1
-options$priorThresholdUniformMax <- 0
-options$priorThresholdUniformMin <- 1
 options$priorZeta <- "priorZetaNormal"
 options$priorZetaCauchyLocation <- 0
 options$priorZetaCauchyScale <- 1
@@ -555,8 +547,6 @@ options$priorThresholdNormalMean <- 0
 options$priorThresholdNormalSd <- 1
 options$priorThresholdStudentDf <- 1
 options$priorThresholdStudentLocation <- 1
-options$priorThresholdUniformMax <- 0
-options$priorThresholdUniformMin <- 1
 options$priorZeta <- "priorZetaNormal"
 options$priorZetaCauchyLocation <- 0
 options$priorZetaCauchyScale <- 1
@@ -676,8 +666,6 @@ options$priorThresholdNormalMean <- 0
 options$priorThresholdNormalSd <- 1
 options$priorThresholdStudentDf <- 1
 options$priorThresholdStudentLocation <- 1
-options$priorThresholdUniformMax <- 0
-options$priorThresholdUniformMin <- 1
 options$priorZeta <- "priorZetaNormal"
 options$priorZetaCauchyLocation <- 0
 options$priorZetaCauchyScale <- 1
@@ -797,8 +785,6 @@ options$priorThresholdNormalMean <- 0
 options$priorThresholdNormalSd <- 1
 options$priorThresholdStudentDf <- 1
 options$priorThresholdStudentLocation <- 1
-options$priorThresholdUniformMax <- 0
-options$priorThresholdUniformMin <- 1
 options$priorZeta <- "priorZetaNormal"
 options$priorZetaCauchyLocation <- 0
 options$priorZetaCauchyScale <- 1
@@ -919,8 +905,6 @@ options$priorThresholdNormalMean <- 0
 options$priorThresholdNormalSd <- 1
 options$priorThresholdStudentDf <- 1
 options$priorThresholdStudentLocation <- 1
-options$priorThresholdUniformMax <- 0
-options$priorThresholdUniformMin <- 1
 options$priorZeta <- "priorZetaNormal"
 options$priorZetaCauchyLocation <- 0
 options$priorZetaCauchyScale <- 1
@@ -1041,8 +1025,6 @@ options$priorThresholdNormalMean <- 0
 options$priorThresholdNormalSd <- 1
 options$priorThresholdStudentDf <- 1
 options$priorThresholdStudentLocation <- 1
-options$priorThresholdUniformMax <- 0
-options$priorThresholdUniformMin <- 1
 options$priorZeta <- "priorZetaNormal"
 options$priorZetaCauchyLocation <- 0
 options$priorZetaCauchyScale <- 1

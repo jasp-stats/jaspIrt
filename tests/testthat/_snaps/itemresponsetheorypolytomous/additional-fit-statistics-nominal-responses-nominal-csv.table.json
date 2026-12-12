@@ -1,0 +1,53 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "cfi": 1,
+      "lower": 0,
+      "rmsea": 0,
+      "tli": 1.0424053103288462,
+      "upper": 0.04094220606039441
+    }
+  ],
+  "footnotes": [],
+  "name": "tableFitStatistics",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "rmsea",
+        "title": "RMSEA",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "95% Confidence Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "95% Confidence Interval",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tli",
+        "title": "TLI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cfi",
+        "title": "CFI",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Additional Fit Statistics"
+}

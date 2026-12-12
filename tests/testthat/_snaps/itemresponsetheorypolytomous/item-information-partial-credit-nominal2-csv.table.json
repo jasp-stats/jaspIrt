@@ -1,0 +1,171 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Difficulty b1": 1.3300218563509085,
+      "Difficulty b2": -0.6490525054837492,
+      "Difficulty b3": -0.0908871728616103,
+      "Difficulty b4": -2.2449870529926517,
+      "df": 4,
+      "item": "Q1",
+      "p": 0.17168993801740287,
+      "rmsea": 0.11048401775760594,
+      "s": 6.392516763253145
+    },
+    {
+      "Difficulty b1": -0.9340762401171536,
+      "Difficulty b2": -0.8686099611964235,
+      "Difficulty b3": 0.29127118698385024,
+      "Difficulty b4": -1.4211565951197598,
+      "df": 5,
+      "item": "Q2",
+      "p": 0.4525163324467725,
+      "rmsea": 0,
+      "s": 4.70822028688974
+    },
+    {
+      "Difficulty b1": 1.2868413614491383,
+      "Difficulty b2": 0.45085442630778405,
+      "Difficulty b3": -1.0710641402493533,
+      "Difficulty b4": "",
+      "df": 6,
+      "item": "Q3",
+      "p": 0.3628547405905705,
+      "rmsea": 0.04387570296051613,
+      "s": 6.565972729222156
+    },
+    {
+      "Difficulty b1": 0.19446881518326495,
+      "Difficulty b2": 0.5478411048612929,
+      "Difficulty b3": -0.20344210216717984,
+      "Difficulty b4": -1.1795562106083288,
+      "df": 8,
+      "item": "Q4",
+      "p": 0.5335787912463813,
+      "rmsea": 0,
+      "s": 7.028333631120131
+    },
+    {
+      "Difficulty b1": 0.906838491125512,
+      "Difficulty b2": 0.31058082852057944,
+      "Difficulty b3": -0.3131347228493321,
+      "Difficulty b4": 0.23569647129238647,
+      "df": 6,
+      "item": "Q5",
+      "p": 0.14769667428366323,
+      "rmsea": 0.10899801477915358,
+      "s": 9.492886764384195
+    },
+    {
+      "Difficulty b1": -0.07536886885860995,
+      "Difficulty b2": -1.2623717729162391,
+      "Difficulty b3": 0.03684057836153176,
+      "Difficulty b4": -2.1899922648623926,
+      "df": 3,
+      "item": "Q6",
+      "p": 0.008620434884184076,
+      "rmsea": 0.24279761912056813,
+      "s": 11.665750526040622
+    },
+    {
+      "Difficulty b1": 0.9421595661098066,
+      "Difficulty b2": 0.11818153800946152,
+      "Difficulty b3": -0.9888441236834853,
+      "Difficulty b4": -0.7871192485879954,
+      "df": 7,
+      "item": "Q7",
+      "p": 0.02489566635510955,
+      "rmsea": 0.16220292029677397,
+      "s": 16.024257062010953
+    },
+    {
+      "Difficulty b1": 2.656468831054347,
+      "Difficulty b2": -0.6374711690670498,
+      "Difficulty b3": 0.9301093265794611,
+      "Difficulty b4": -1.1864456050937386,
+      "df": 1,
+      "item": "Q8",
+      "p": 0.011758604201879993,
+      "rmsea": 0.330334042120868,
+      "s": 6.346908389811658
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "p"
+      ],
+      "myOrder": 21,
+      "rows": null,
+      "symbol": 0,
+      "text": "The null hypothesis specifies local independence. However, local dependence indexes are intended to be used not for hypothesis testing but for diagnostic purposes (Chen & Thissen, 1997)."
+    }
+  ],
+  "name": "tableItemStatistics",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "item",
+        "title": "Item",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s",
+        "title": "Signed X²",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        ".footnotes": [
+          0
+        ],
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rmsea",
+        "title": "RMSEA",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b1",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b2",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b2",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b3",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b3",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b4",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b4",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Item Information"
+}

@@ -1,0 +1,201 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Difficulty b": 0,
+      "Discrimination a": 1.7188868555634818,
+      "Threshold 1": 0.6065521942870534,
+      "Threshold 2": 0.23358293481754216,
+      "Threshold 3": -0.09735700838573011,
+      "Threshold 4": -0.4369647359637445,
+      "df": 39,
+      "item": "Q1",
+      "p": 0.46770644899523417,
+      "rmsea": 0.0024950427041904935,
+      "s": 39.04831407286099
+    },
+    {
+      "Difficulty b": -0.32908985742993657,
+      "Discrimination a": 1.9357250273133406,
+      "Threshold 1": 0.6065521942870534,
+      "Threshold 2": 0.23358293481754216,
+      "Threshold 3": -0.09735700838573011,
+      "Threshold 4": -0.4369647359637445,
+      "df": 42,
+      "item": "Q2",
+      "p": 0.015320030060728738,
+      "rmsea": 0.05152781250252986,
+      "s": 64.1914550255109
+    },
+    {
+      "Difficulty b": -0.3437563418898605,
+      "Discrimination a": 1.0897021445693154,
+      "Threshold 1": 0.6065521942870534,
+      "Threshold 2": 0.23358293481754216,
+      "Threshold 3": -0.09735700838573011,
+      "Threshold 4": -0.4369647359637445,
+      "df": 39,
+      "item": "Q3",
+      "p": 0.1411411524055465,
+      "rmsea": 0.035026049425924355,
+      "s": 48.5213821380238
+    },
+    {
+      "Difficulty b": 0.5468064020679511,
+      "Discrimination a": 2.1910728162935182,
+      "Threshold 1": 0.6065521942870534,
+      "Threshold 2": 0.23358293481754216,
+      "Threshold 3": -0.09735700838573011,
+      "Threshold 4": -0.4369647359637445,
+      "df": 33,
+      "item": "Q4",
+      "p": 0.059338377688338606,
+      "rmsea": 0.04539526467806095,
+      "s": 46.53281427244066
+    },
+    {
+      "Difficulty b": 0.20525991669293478,
+      "Discrimination a": 1.5414316663885137,
+      "Threshold 1": 0.6065521942870534,
+      "Threshold 2": 0.23358293481754216,
+      "Threshold 3": -0.09735700838573011,
+      "Threshold 4": -0.4369647359637445,
+      "df": 38,
+      "item": "Q5",
+      "p": 0.17929564743217438,
+      "rmsea": 0.032173123230890686,
+      "s": 45.82750074944825
+    },
+    {
+      "Difficulty b": -0.5154167165998911,
+      "Discrimination a": 1.252909842383209,
+      "Threshold 1": 0.6065521942870534,
+      "Threshold 2": 0.23358293481754216,
+      "Threshold 3": -0.09735700838573011,
+      "Threshold 4": -0.4369647359637445,
+      "df": 38,
+      "item": "Q6",
+      "p": 0.8901558310794514,
+      "rmsea": 0,
+      "s": 27.723512704599596
+    },
+    {
+      "Difficulty b": 1.0025823002410577,
+      "Discrimination a": 1.4498671248527992,
+      "Threshold 1": 0.6065521942870534,
+      "Threshold 2": 0.23358293481754216,
+      "Threshold 3": -0.09735700838573011,
+      "Threshold 4": -0.4369647359637445,
+      "df": 24,
+      "item": "Q7",
+      "p": 0.07959172364171369,
+      "rmsea": 0.046424010001254734,
+      "s": 34.29318125315336
+    },
+    {
+      "Difficulty b": -0.2738423025071941,
+      "Discrimination a": 1.6725795091051177,
+      "Threshold 1": 0.6065521942870534,
+      "Threshold 2": 0.23358293481754216,
+      "Threshold 3": -0.09735700838573011,
+      "Threshold 4": -0.4369647359637445,
+      "df": 42,
+      "item": "Q8",
+      "p": 0.06600272507076867,
+      "rmsea": 0.04174165359468973,
+      "s": 56.562692059397826
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "p"
+      ],
+      "myOrder": 25,
+      "rows": null,
+      "symbol": 0,
+      "text": "The null hypothesis specifies local independence. However, local dependence indexes are intended to be used not for hypothesis testing but for diagnostic purposes (Chen & Thissen, 1997)."
+    }
+  ],
+  "name": "tableItemStatistics",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "item",
+        "title": "Item",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s",
+        "title": "Signed X²",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        ".footnotes": [
+          0
+        ],
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rmsea",
+        "title": "RMSEA",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Discrimination a",
+        "overTitle": "IRT parameters",
+        "title": "Discrimination a",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Threshold 1",
+        "overTitle": "IRT parameters",
+        "title": "Threshold 1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Threshold 2",
+        "overTitle": "IRT parameters",
+        "title": "Threshold 2",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Threshold 3",
+        "overTitle": "IRT parameters",
+        "title": "Threshold 3",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Threshold 4",
+        "overTitle": "IRT parameters",
+        "title": "Threshold 4",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Item Information"
+}

@@ -1,0 +1,160 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "aic": 4.117918552516585,
+      "bic": 20.609505385256853,
+      "df": 5,
+      "hq": 10.791811473931375,
+      "item": "Q1",
+      "p": 0.31786256095122867,
+      "sabic": 4.768987887783169,
+      "x2": 5.882081447483415
+    },
+    {
+      "aic": 5.032117840714818,
+      "bic": 21.52370467345463,
+      "df": 5,
+      "hq": 11.706010762129154,
+      "item": "Q2",
+      "p": 0.419812472640792,
+      "sabic": 5.683187175981402,
+      "x2": 4.967882159285182
+    },
+    {
+      "aic": 4.675561563166866,
+      "bic": 21.167148395907134,
+      "df": 5,
+      "hq": 11.349454484581656,
+      "item": "Q3",
+      "p": 0.3775809293641028,
+      "sabic": 5.32663089843345,
+      "x2": 5.324438436833134
+    },
+    {
+      "aic": 4.930878958597987,
+      "bic": 21.422465791338254,
+      "df": 5,
+      "hq": 11.604771880012777,
+      "item": "Q4",
+      "p": 0.40750298631195925,
+      "sabic": 5.581948293864571,
+      "x2": 5.069121041402013
+    },
+    {
+      "aic": 7.666050981321405,
+      "bic": 24.157637814061673,
+      "df": 5,
+      "hq": 14.339943902736195,
+      "item": "Q5",
+      "p": 0.801268044994266,
+      "sabic": 8.317120316587989,
+      "x2": 2.333949018678595
+    },
+    {
+      "aic": 5.09966724560536,
+      "bic": 21.591254078345628,
+      "df": 5,
+      "hq": 11.77356016702015,
+      "item": "Q6",
+      "p": 0.4281645307452523,
+      "sabic": 5.750736580871944,
+      "x2": 4.90033275439464
+    },
+    {
+      "aic": 3.6220127068372676,
+      "bic": 20.11359953957708,
+      "df": 5,
+      "hq": 10.295905628251603,
+      "item": "Q7",
+      "p": 0.27115637565895445,
+      "sabic": 4.273082042103852,
+      "x2": 6.377987293162732
+    },
+    {
+      "aic": 5.553173765259544,
+      "bic": 22.04476059799981,
+      "df": 5,
+      "hq": 12.227066686674334,
+      "item": "Q8",
+      "p": 0.4870292729132043,
+      "sabic": 6.204243100526128,
+      "x2": 4.446826234740456
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "For each item, the null hypothesis specifies that there is no DIF between the groups."
+    },
+    {
+      "cols": [
+        "p"
+      ],
+      "myOrder": 23,
+      "rows": null,
+      "symbol": 0,
+      "text": "p-values are not adjusted for multiple comparisons."
+    }
+  ],
+  "name": "tableDifAnalysis",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "item",
+        "title": "Item",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sabic",
+        "title": "SABIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "hq",
+        "title": "HQ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "x2",
+        "title": "X2",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Differential Item Functioning (DIF)"
+}

@@ -1,0 +1,186 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Difficulty b1": 4.452839530092582,
+      "Difficulty b2": -1.5726733324777595,
+      "Difficulty b3": -0.11137873334040371,
+      "Difficulty b4": -6.769821628221498,
+      "Discrimination a": 0.33677070734366105,
+      "df": 4,
+      "item": "Q1",
+      "p": 0.2590282930062182,
+      "rmsea": 0.08105567039223921,
+      "s": 5.2877242537361235
+    },
+    {
+      "Difficulty b1": -1.7351857032648894,
+      "Difficulty b2": -1.4553555735150212,
+      "Difficulty b3": 0.2310823485250979,
+      "Difficulty b4": -1.7105517831755441,
+      "Discrimination a": 0.7843184607245771,
+      "df": 4,
+      "item": "Q2",
+      "p": 0.11406925561840614,
+      "rmsea": 0.1326149652049063,
+      "s": 7.446998883274507
+    },
+    {
+      "Difficulty b1": 0.5490631120755627,
+      "Difficulty b2": 0.44013918867726776,
+      "Difficulty b3": -0.12436139408128544,
+      "Difficulty b4": "",
+      "Discrimination a": 1.578940397844441,
+      "df": 4,
+      "item": "Q3",
+      "p": 0.5555126161000032,
+      "rmsea": 0,
+      "s": 3.013836230023515
+    },
+    {
+      "Difficulty b1": 0.690388375329249,
+      "Difficulty b2": 1.4847998978961603,
+      "Difficulty b3": -0.4948796264767812,
+      "Difficulty b4": -3.0683916191168574,
+      "Discrimination a": 0.40282011696541675,
+      "df": 7,
+      "item": "Q4",
+      "p": 0.4902000201336412,
+      "rmsea": 0,
+      "s": 6.43294819389416
+    },
+    {
+      "Difficulty b1": 2.3078867400323655,
+      "Difficulty b2": 0.7804928872060697,
+      "Difficulty b3": -0.8407074278637698,
+      "Difficulty b4": 0.33790403489206433,
+      "Discrimination a": 0.4157920642000588,
+      "df": 6,
+      "item": "Q5",
+      "p": 0.12110011652279642,
+      "rmsea": 0.1178814026582448,
+      "s": 10.085431377246522
+    },
+    {
+      "Difficulty b1": 1.8945408647601534,
+      "Difficulty b2": -5.614834037039459,
+      "Difficulty b3": 1.1480183867317497,
+      "Difficulty b4": -12.717620726245624,
+      "Discrimination a": 0.17251955642631614,
+      "df": 3,
+      "item": "Q6",
+      "p": 0.0030995977151032027,
+      "rmsea": 0.2718253406305521,
+      "s": 13.861685323910601
+    },
+    {
+      "Difficulty b1": 1.9589004084917556,
+      "Difficulty b2": 0.2786480063809911,
+      "Difficulty b3": -2.0022241590776466,
+      "Difficulty b4": -1.6215824316001604,
+      "Discrimination a": 0.48748011866473384,
+      "df": 7,
+      "item": "Q7",
+      "p": 0.031228227586200343,
+      "rmsea": 0.15646910465440378,
+      "s": 15.397525183993313
+    },
+    {
+      "Difficulty b1": 3.471526860745646,
+      "Difficulty b2": -0.7535513612016991,
+      "Difficulty b3": 1.486964871279206,
+      "Difficulty b4": -1.203771138052757,
+      "Discrimination a": 0.7478110004782966,
+      "df": 0,
+      "item": "Q8",
+      "p": "NaN",
+      "rmsea": "NaN",
+      "s": "NaN"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "p"
+      ],
+      "myOrder": 23,
+      "rows": null,
+      "symbol": 0,
+      "text": "The null hypothesis specifies local independence. However, local dependence indexes are intended to be used not for hypothesis testing but for diagnostic purposes (Chen & Thissen, 1997)."
+    }
+  ],
+  "name": "tableItemStatistics",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "item",
+        "title": "Item",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s",
+        "title": "Signed X²",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        ".footnotes": [
+          0
+        ],
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rmsea",
+        "title": "RMSEA",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Discrimination a",
+        "overTitle": "IRT parameters",
+        "title": "Discrimination a",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b1",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b2",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b2",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b3",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b3",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b4",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b4",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Item Information"
+}

@@ -1,0 +1,330 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Difficulty b1": -0.6041941497684207,
+      "Difficulty b2": -0.2068704154285918,
+      "Difficulty b3": -0.0065946588612678676,
+      "Difficulty b4": 0.47977646312922045,
+      "Discrimination a": 1.7833296150172626,
+      "df": 41,
+      "item": "Q1",
+      "p": 0.08620588311889554,
+      "rmsea": 0.039675904245566176,
+      "s": 53.843713224681515
+    },
+    {
+      "Difficulty b1": -0.41985942418066224,
+      "Difficulty b2": 0.02822005445307757,
+      "Difficulty b3": 0.6469371334067955,
+      "Difficulty b4": 0.8900456153057668,
+      "Discrimination a": 1.571918453075798,
+      "df": 42,
+      "item": "Q2",
+      "p": 0.5870730132022646,
+      "rmsea": 0,
+      "s": 39.36953485278936
+    },
+    {
+      "Difficulty b1": -0.2121249763353468,
+      "Difficulty b2": 0.11792004522779043,
+      "Difficulty b3": 0.5150912173332514,
+      "Difficulty b4": 0.6931031279890756,
+      "Discrimination a": 1.2293436061914575,
+      "df": 44,
+      "item": "Q3",
+      "p": 0.08857903187675334,
+      "rmsea": 0.03871508918904529,
+      "s": 57.124001794298145
+    },
+    {
+      "Difficulty b1": -1.1044692247726569,
+      "Difficulty b2": -0.7725389417416166,
+      "Difficulty b3": -0.5353750857318237,
+      "Difficulty b4": -0.11634786559818854,
+      "Discrimination a": 2.134652749426632,
+      "df": 33,
+      "item": "Q4",
+      "p": 0.04075025167503674,
+      "rmsea": 0.048441533688582644,
+      "s": 48.410005216132404
+    },
+    {
+      "Difficulty b1": -1.1358689744163917,
+      "Difficulty b2": -0.4067976145261706,
+      "Difficulty b3": -0.05728226326524765,
+      "Difficulty b4": 0.3488930248444905,
+      "Discrimination a": 1.2337189632955627,
+      "df": 44,
+      "item": "Q5",
+      "p": 0.3507058808140695,
+      "rmsea": 0.018505728578451855,
+      "s": 46.99859718636045
+    },
+    {
+      "Difficulty b1": -0.054183229441953557,
+      "Difficulty b2": 0.26947170473432974,
+      "Difficulty b3": 0.4506446642947772,
+      "Difficulty b4": 0.917857805059245,
+      "Discrimination a": 1.305603966601462,
+      "df": 42,
+      "item": "Q6",
+      "p": 0.28360351782509186,
+      "rmsea": 0.023841465547202574,
+      "s": 46.750816577146544
+    },
+    {
+      "Difficulty b1": -1.2799413834001476,
+      "Difficulty b2": -1.0882397152382868,
+      "Difficulty b3": -0.8676483488662647,
+      "Difficulty b4": -0.5729484662637915,
+      "Discrimination a": 1.83058722354009,
+      "df": 27,
+      "item": "Q7",
+      "p": 0.187981018465254,
+      "rmsea": 0.03418825494627874,
+      "s": 33.280159998908125
+    },
+    {
+      "Difficulty b1": -0.2956172445034395,
+      "Difficulty b2": -0.012087989482326375,
+      "Difficulty b3": 0.4435322756429227,
+      "Difficulty b4": 0.6795900050904103,
+      "Discrimination a": 1.7404164640033222,
+      "df": 37,
+      "item": "Q8",
+      "p": 0.7215583760659784,
+      "rmsea": 0,
+      "s": 31.562173129963824
+    },
+    {
+      "Difficulty b1": -1.7803511433102763,
+      "Difficulty b2": -1.127687458992702,
+      "Difficulty b3": -0.5827565669605311,
+      "Difficulty b4": -0.17502257233264185,
+      "Discrimination a": 1.5485898674507503,
+      "df": 42,
+      "item": "Q9",
+      "p": 0.1581830793771242,
+      "rmsea": 0.03302099514290187,
+      "s": 51.11344719286185
+    },
+    {
+      "Difficulty b1": -0.7510598665938478,
+      "Difficulty b2": -0.40845318020039745,
+      "Difficulty b3": -0.19284784485182047,
+      "Difficulty b4": 0.08030757062700553,
+      "Discrimination a": 2.060746281950506,
+      "df": 32,
+      "item": "Q10",
+      "p": 0.8143178937391777,
+      "rmsea": 0,
+      "s": 24.79316943759869
+    },
+    {
+      "Difficulty b1": -1.2441549577485946,
+      "Difficulty b2": -0.3282319748257465,
+      "Difficulty b3": -0.039272188088098396,
+      "Difficulty b4": 0.19028131729817604,
+      "Discrimination a": 1.2555260696459611,
+      "df": 46,
+      "item": "Q11",
+      "p": 0.3757116918091813,
+      "rmsea": 0.016241828863273078,
+      "s": 48.41479778215753
+    },
+    {
+      "Difficulty b1": -0.29013827197673525,
+      "Difficulty b2": -0.10869547394986492,
+      "Difficulty b3": 0.2799331974797375,
+      "Difficulty b4": 0.49641053992187917,
+      "Discrimination a": 1.615700190810942,
+      "df": 38,
+      "item": "Q12",
+      "p": 0.5894597435005384,
+      "rmsea": 0,
+      "s": 35.41801171025012
+    },
+    {
+      "Difficulty b1": -1.647206994177259,
+      "Difficulty b2": -1.1222330243269525,
+      "Difficulty b3": -0.6180343136361148,
+      "Difficulty b4": -0.28096453854223835,
+      "Discrimination a": 1.257790058000485,
+      "df": 42,
+      "item": "Q13",
+      "p": 0.19464265726919505,
+      "rmsea": 0.030260730068713937,
+      "s": 49.65351909310892
+    },
+    {
+      "Difficulty b1": 0.3128524277333686,
+      "Difficulty b2": 0.9542425356628988,
+      "Difficulty b3": 1.276611056182019,
+      "Difficulty b4": 1.829883081467144,
+      "Discrimination a": 1.378487462187436,
+      "df": 36,
+      "item": "Q14",
+      "p": 0.46515253298970466,
+      "rmsea": 0.0032304697308784976,
+      "s": 36.07476303606273
+    },
+    {
+      "Difficulty b1": -0.16906268756761633,
+      "Difficulty b2": 0.3290040637216938,
+      "Difficulty b3": 0.8762120994146181,
+      "Difficulty b4": 1.4975513880600944,
+      "Discrimination a": 1.3508730275565297,
+      "df": 46,
+      "item": "Q15",
+      "p": 0.9299982054055912,
+      "rmsea": 0,
+      "s": 32.71095591740434
+    },
+    {
+      "Difficulty b1": -0.588329135397487,
+      "Difficulty b2": -0.2549416204053793,
+      "Difficulty b3": 0.14094666319335808,
+      "Difficulty b4": 0.6350224223776155,
+      "Discrimination a": 2.0608587771029123,
+      "df": 39,
+      "item": "Q16",
+      "p": 0.24371925561456256,
+      "rmsea": 0.027176376160023438,
+      "s": 44.73192862386405
+    },
+    {
+      "Difficulty b1": -1.014505349106553,
+      "Difficulty b2": -0.32880928589068853,
+      "Difficulty b3": -0.09282057456832159,
+      "Difficulty b4": 0.6435047527705857,
+      "Discrimination a": 1.1067048967855515,
+      "df": 45,
+      "item": "Q17",
+      "p": 0.7646851266548935,
+      "rmsea": 0,
+      "s": 37.89214683211537
+    },
+    {
+      "Difficulty b1": -0.859262312954276,
+      "Difficulty b2": -0.21044002553019828,
+      "Difficulty b3": 0.11394671985185494,
+      "Difficulty b4": 0.43250000198712174,
+      "Discrimination a": 1.368281313790933,
+      "df": 43,
+      "item": "Q18",
+      "p": 0.4499694517089391,
+      "rmsea": 0.00765346545672035,
+      "s": 43.50123084013564
+    },
+    {
+      "Difficulty b1": -0.5874952563634366,
+      "Difficulty b2": -0.040583405012155245,
+      "Difficulty b3": 0.8051538386702114,
+      "Difficulty b4": 1.5185115506112188,
+      "Discrimination a": 1.165674971565787,
+      "df": 51,
+      "item": "Q19",
+      "p": 0.9261886446984596,
+      "rmsea": 0,
+      "s": 37.18407073473677
+    },
+    {
+      "Difficulty b1": -1.017738329470554,
+      "Difficulty b2": -0.5463724079301421,
+      "Difficulty b3": 0.4862277075233563,
+      "Difficulty b4": 1.7035858694571537,
+      "Discrimination a": 0.7333036698931249,
+      "df": 66,
+      "item": "Q20",
+      "p": 0.5336476548945747,
+      "rmsea": 0,
+      "s": 64.37484471427645
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "p"
+      ],
+      "myOrder": 23,
+      "rows": null,
+      "symbol": 0,
+      "text": "The null hypothesis specifies local independence. However, local dependence indexes are intended to be used not for hypothesis testing but for diagnostic purposes (Chen & Thissen, 1997)."
+    }
+  ],
+  "name": "tableItemStatistics",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "item",
+        "title": "Item",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s",
+        "title": "Signed X²",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        ".footnotes": [
+          0
+        ],
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rmsea",
+        "title": "RMSEA",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Discrimination a",
+        "overTitle": "IRT parameters",
+        "title": "Discrimination a",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b1",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b2",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b2",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b3",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b3",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b4",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b4",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Item Information"
+}

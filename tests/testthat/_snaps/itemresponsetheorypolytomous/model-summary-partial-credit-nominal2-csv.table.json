@@ -1,0 +1,70 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "aic": 992.5867199128625,
+      "bic": 1053.7714560865631,
+      "df": 4,
+      "items": 8,
+      "m2": 9.375322206092406,
+      "n": 50,
+      "p": 0.052373109683133356
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The null hypothesis implies independence between items."
+    }
+  ],
+  "name": "tableSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "items",
+        "title": "Items",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "title": "Respondents",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "m2",
+        "title": "M₂",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary"
+}

@@ -1,0 +1,174 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Difficulty b": 0,
+      "Threshold 1": 0.5441959296610713,
+      "Threshold 2": -0.518711702141345,
+      "Threshold 3": -0.29669552621251644,
+      "Threshold 4": -1.4390298111037105,
+      "df": 6,
+      "item": "Q1",
+      "p": 0.4596061766827397,
+      "rmsea": 0,
+      "s": 5.6831193670369355
+    },
+    {
+      "Difficulty b": 0.09385098615107923,
+      "Threshold 1": 0.5441959296610713,
+      "Threshold 2": -0.518711702141345,
+      "Threshold 3": -0.29669552621251644,
+      "Threshold 4": -1.4390298111037105,
+      "df": 4,
+      "item": "Q2",
+      "p": 0.008391110862799912,
+      "rmsea": 0.22222885467840894,
+      "s": 13.67959011492877
+    },
+    {
+      "Difficulty b": -0.3087369602790579,
+      "Threshold 1": 0.5441959296610713,
+      "Threshold 2": -0.518711702141345,
+      "Threshold 3": -0.29669552621251644,
+      "Threshold 4": -1.4390298111037105,
+      "df": 4,
+      "item": "Q4",
+      "p": 0.29512569244223774,
+      "rmsea": 0.06868159188333024,
+      "s": 4.924563568471154
+    },
+    {
+      "Difficulty b": -0.6439216856983226,
+      "Threshold 1": 0.5441959296610713,
+      "Threshold 2": -0.518711702141345,
+      "Threshold 3": -0.29669552621251644,
+      "Threshold 4": -1.4390298111037105,
+      "df": 4,
+      "item": "Q5",
+      "p": 0.4572821831246453,
+      "rmsea": 0,
+      "s": 3.6374942171801754
+    },
+    {
+      "Difficulty b": 0.36594147741084065,
+      "Threshold 1": 0.5441959296610713,
+      "Threshold 2": -0.518711702141345,
+      "Threshold 3": -0.29669552621251644,
+      "Threshold 4": -1.4390298111037105,
+      "df": 2,
+      "item": "Q6",
+      "p": 0.020694788821924007,
+      "rmsea": 0.2423470844671948,
+      "s": 7.755746716275467
+    },
+    {
+      "Difficulty b": -0.24011637453506984,
+      "Threshold 1": 0.5441959296610713,
+      "Threshold 2": -0.518711702141345,
+      "Threshold 3": -0.29669552621251644,
+      "Threshold 4": -1.4390298111037105,
+      "df": 4,
+      "item": "Q7",
+      "p": 0.06093266644610215,
+      "rmsea": 0.1598258383576658,
+      "s": 9.00668252691922
+    },
+    {
+      "Difficulty b": -0.8779320547682439,
+      "Threshold 1": 0.5441959296610713,
+      "Threshold 2": -0.518711702141345,
+      "Threshold 3": -0.29669552621251644,
+      "Threshold 4": -1.4390298111037105,
+      "df": 4,
+      "item": "Q8",
+      "p": 0.08713360703109237,
+      "rmsea": 0.14505778495436486,
+      "s": 8.124185151269884
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "p"
+      ],
+      "myOrder": 23,
+      "rows": null,
+      "symbol": 0,
+      "text": "The null hypothesis specifies local independence. However, local dependence indexes are intended to be used not for hypothesis testing but for diagnostic purposes (Chen & Thissen, 1997)."
+    }
+  ],
+  "name": "tableItemStatistics",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "item",
+        "title": "Item",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "s",
+        "title": "Signed X²",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        ".footnotes": [
+          0
+        ],
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rmsea",
+        "title": "RMSEA",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Threshold 1",
+        "overTitle": "IRT parameters",
+        "title": "Threshold 1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Threshold 2",
+        "overTitle": "IRT parameters",
+        "title": "Threshold 2",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Threshold 3",
+        "overTitle": "IRT parameters",
+        "title": "Threshold 3",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Threshold 4",
+        "overTitle": "IRT parameters",
+        "title": "Threshold 4",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Difficulty b",
+        "overTitle": "IRT parameters",
+        "title": "Difficulty b",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Item Information"
+}

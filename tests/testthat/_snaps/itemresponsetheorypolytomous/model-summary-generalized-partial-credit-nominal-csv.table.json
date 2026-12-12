@@ -1,0 +1,82 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "aic": 3874.325027993008,
+      "bic": 4006.2577226549292,
+      "df": "",
+      "items": 8,
+      "m2": "",
+      "n": 200,
+      "p": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The null hypothesis implies independence between items."
+    },
+    {
+      "cols": [
+        "m2"
+      ],
+      "myOrder": 16,
+      "rows": null,
+      "symbol": 0,
+      "text": "Statistic cannot be calculated (too few degrees of freedom)"
+    }
+  ],
+  "name": "tableSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "items",
+        "title": "Items",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "title": "Respondents",
+        "type": "integer"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "m2",
+        "title": "M₂",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary"
+}
