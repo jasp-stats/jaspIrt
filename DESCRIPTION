@@ -1,7 +1,7 @@
 Package: jaspIrt
 Type: Package
 Title: Item Response Theory Module
-Version: 0.18.1
+Version: 0.18.1.1
 Date: 2023-10-20
 Author: Koen Derks
 Maintainer: Koen Derks <k.derks@nyenrode.nl>
